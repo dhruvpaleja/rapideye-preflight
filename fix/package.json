@@ -1,0 +1,1 @@
+{"name":"rapideye-mirror-fix","type":"module","private":true,"scripts":{"test":"node --test test/"}}
